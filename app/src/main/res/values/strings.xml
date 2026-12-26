@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AtlasShield</string>
+    <string name="vpn_notification_channel_name">AtlasShield VPN Service</string>
+    <string name="vpn_notification_channel_desc">Shows active DNS Shield VPN protection status and quick disconnect control.</string>
+    <string name="vpn_notification_title_connected">AtlasShield Protected</string>
+    <string name="vpn_notification_title_connecting">AtlasShield Connecting</string>
+    <string name="vpn_notification_action_disconnect">Disconnect</string>
+    <string name="cd_connect_shield">Toggle VPN Shield connection</string>
+    <string name="cd_refresh_ip">Refresh public IP address</string>
+    <string name="cd_copy_ip">Copy public IP address</string>
+    <string name="cd_network_map_bg">Global network map visualization</string>
+    <string name="cd_firewall_banner">DNS firewall prism shield illustration</string>
+    <string name="cd_add_profile">Add custom gateway or profile</string>
+    <string name="cd_import_conf">Import configuration file</string>
+    <string name="cd_scan_latency">Scan gateway latency</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

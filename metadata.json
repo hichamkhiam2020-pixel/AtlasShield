@@ -1,0 +1,6 @@
+{
+  "name": "AtlasShield",
+  "description": "On-device Android VpnService DNS shield, real-time tracker firewall, latency scanner, and local tunnel profile vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
